@@ -1,7 +1,19 @@
 # STARFALL SALVAGE
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/DavidTimoteus/starfall-salvage/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/DavidTimoteus/starfall-salvage/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 A space exploration game: chart seven sites across five sectors, finish three
 Guild contracts, and come home — before the mission clock runs out.
+
+## Run it
+
+```sh
+node serve.ts   # then open http://localhost:8080
+```
+
+Or open `game/index.html` directly in a browser.
 
 ## Play
 
@@ -68,3 +80,7 @@ node tools/playtest.mjs        # headless play-through + screenshots
 ## Credits
 
 Built for the make.fun "Best Space Exploration Game" bounty.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
