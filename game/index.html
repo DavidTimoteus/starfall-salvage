@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Starfall Salvage</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070a18;
+    color: #eef1f5;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    height: 100%;
+    overflow: hidden;
+  }
+  #wrap {
+    position: fixed;
+    inset: 0;
+  }
+  canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    background: #070a18;
+  }
+  #status {
+    position: absolute;
+    right: 12px;
+    bottom: 8px;
+    font-size: 13px;
+    color: #9aa3b8;
+    background: rgba(7, 10, 24, 0.7);
+    padding: 4px 10px;
+    border-radius: 4px;
+    pointer-events: none;
+  }
+  noscript {
+    color: #e5534b;
+    font-size: 14px;
+    position: absolute;
+    top: 12px;
+    left: 12px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="Starfall Salvage game"></canvas>
+  <div id="status" aria-live="polite">Loading Starfall Salvage…</div>
+  <noscript>This game needs JavaScript.</noscript>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
